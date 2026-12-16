@@ -6,7 +6,9 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "dev:apatma": "npm --prefix apps/apatma run dev",
+    "build:apatma": "npm --prefix apps/apatma run build"
   },
   "dependencies": {
     "react": "^19.0.0",
